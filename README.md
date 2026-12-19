@@ -1,16 +1,16 @@
-# 🚀 AI Predictive Maintenance Dashboard
+#  AI Predictive Maintenance Dashboard
 
 An interactive **Machine Learning + Data Analytics dashboard** built using **Python, Streamlit, and Scikit-learn** to predict machine failures based on sensor data.
 
 ---
 
-## 📌 📖 Project Overview
+##  Project Overview
 
 This project simulates a **real-world industrial predictive maintenance system** where sensor data such as:
 
-* 🌡️ Temperature
-* 🔊 Vibration
-* ⚡ Current
+*  Temperature
+*  Vibration
+*  Current
 
 are used to **predict machine failure** using a trained Machine Learning model.
 
@@ -22,27 +22,27 @@ It also provides a **modern dashboard interface** for:
 
 ---
 
-## 🎯 🔥 Key Features
+##  Key Features
 
-✅ Real-time prediction using sliders
+- Real-time prediction using sliders
 
-✅ Upload CSV & predict multiple records
+- Upload CSV & predict multiple records
 
-✅ Download prediction results
+- Download prediction results
 
-✅ Interactive data visualization
+- Interactive data visualization
 
-✅ Correlation heatmap
+- Correlation heatmap
 
-✅ Feature importance graph
+- Feature importance graph
 
-✅ Clean and modern UI (Streamlit)
+- Clean and modern UI (Streamlit)
 
-✅ Organized tabs (Dashboard / Analytics / Upload)
+- Organized tabs (Dashboard / Analytics / Upload)
 
 ---
 
-## 🛠️ 🧠 Tech Stack
+##  Tech Stack
 
 * **Python**
   
@@ -58,7 +58,7 @@ It also provides a **modern dashboard interface** for:
 
 
 
-## 📂 📁 Project Structure
+##  Project Structure
 
 ```
 AI-Predictive-Maintenance/
@@ -85,9 +85,9 @@ AI-Predictive-Maintenance/
 ```
 ---
 
-## ⚙️ 🚀 Installation & Setup
+##  Installation & Setup
 
-### 1️⃣ Clone Repository
+### 1️ Clone Repository
 
 ```
 git clone https://github.com/sakshimaurya2306-commits/AI-Predictive-Maintenance-Dashboard.git
@@ -96,7 +96,7 @@ cd AI-Predictive-Maintenance
 
 ---
 
-### 2️⃣ Install Dependencies
+### 2️ Install Dependencies
 
 ```
 pip install -r requirements.txt
@@ -104,7 +104,7 @@ pip install -r requirements.txt
 
 ---
 
-### 3️⃣ Train Model
+### 3️ Train Model
 
 ```
 python src/train.py
@@ -112,7 +112,7 @@ python src/train.py
 
 ---
 
-### 4️⃣ Run Dashboard
+### 4️ Run Dashboard
 
 ```
 streamlit run dashboard/app.py
@@ -120,21 +120,21 @@ streamlit run dashboard/app.py
 
 ---
 
-## 📊 📈 Dashboard Sections
+##  Dashboard Sections
 
-### 📊 Dashboard Tab
+###  Dashboard Tab
 
 * Input sensor values manually
 * Get instant prediction
 
-### 📈 Analytics Tab
+###  Analytics Tab
 
 * Correlation heatmap
 * Feature importance
 * Sensor trends
 * Failure distribution
 
-### 📂 Upload Tab
+###  Upload Tab
 
 * Upload CSV file
 * Bulk prediction
@@ -143,7 +143,7 @@ streamlit run dashboard/app.py
 
 ---
 
-## 📄 📥 CSV Format
+##  CSV Format
 
 Make sure your CSV file has the following columns:
 
@@ -160,7 +160,7 @@ Example:
 
 ---
 
-## 🧠 🔍 Machine Learning Model
+##  Machine Learning Model
 
 * Model Used: **Random Forest Classifier**
 * Problem Type: **Binary Classification**
@@ -171,7 +171,7 @@ Example:
 
 ---
 
-## 📌 🎯 Use Cases
+##  Use Cases
 
 * Industrial machine monitoring
 * Predictive maintenance systems
@@ -181,13 +181,13 @@ Example:
 ---
 
 
-## 📸 📷 Screenshots
+##  Screenshots
 
-### 📊 Dashboard
+###  Dashboard
 ![Dashboard](outputs/dashboard.jpeg)
 ---
 
-### 📈 Analytics
+###  Analytics
 ![Analytics](outputs/graph1.jpeg)
 
 
@@ -197,7 +197,7 @@ Example:
 ![Analytics](outputs/sensor_trends.jpeg)
 
 ---
-### 📂 Upload & Prediction
+###  Upload & Prediction
 
 ![Upload](outputs/upload.jpeg)
 
@@ -208,7 +208,7 @@ Example:
 
 ---
 
-## 🚀 🔮 Future Improvements
+##  Future Improvements
 
 * Real-time IoT data integration
 * Deep learning models (LSTM)
@@ -217,7 +217,7 @@ Example:
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 Sakshi Ramakabal Maurya B.Tech in Information Technology at K.j. Somaiya institute of technology
 
